@@ -1,5 +1,8 @@
 # Liste des types de congés
 
+## Congés supplémentaire
+*
+
 [Ici une liste de congés supplémentaire à prendre en compte !](https://emploi.belgique.be/fr/themes/jours-feries-et-conges)
 
 ## Congés principaux à implémenter
