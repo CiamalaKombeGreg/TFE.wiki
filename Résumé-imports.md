@@ -7,3 +7,5 @@
 `npx expo install react-native-gesture-handler react-native-reanimated`
 
 `npx expo install @react-native-community/datetimepicker`
+
+`npx expo install nativewind tailwindcss@^3.4.17 react-native-reanimated@3.16.2 react-native-safe-area-context`
