@@ -1,5 +1,7 @@
 # Résumé des imports de librairies
 
+## Expo
+
 `npm install @react-navigation/drawer`
 
 `npx expo install react-native-gesture-handler react-native-reanimated`
@@ -8,4 +10,8 @@
 
 `npx expo install nativewind tailwindcss@^3.4.17 react-native-reanimated@3.16.2 react-native-safe-area-context`
 
+## Nestjs
+
 `npm install class-validator`
+
+`npm install class-transformer`
