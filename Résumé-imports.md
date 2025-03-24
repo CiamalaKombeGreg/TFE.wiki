@@ -12,6 +12,10 @@
 
 `npm i @tanstack/react-query`
 
+`npm i recyclerlistview@1.2.3`
+
+`npm install --save react-native-calendars`
+
 ## Nestjs
 
 `npm install class-validator`
