@@ -12,6 +12,8 @@
 
 `npm i @tanstack/react-query`
 
+`npm install react-native-calendars`
+
 ## Nestjs
 
 `npm install class-validator`
