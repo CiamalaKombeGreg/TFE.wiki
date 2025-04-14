@@ -16,6 +16,8 @@
 
 `npm install --save react-native-calendars`
 
+`npm install expo-image`
+
 ## Nestjs
 
 `npm install class-validator`
