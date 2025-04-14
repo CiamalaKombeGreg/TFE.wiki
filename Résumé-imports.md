@@ -16,12 +16,6 @@
 
 `npm install --save react-native-calendars`
 
-`npx expo install expo-auth-session expo-crypto` _Gestion des sessions_
-
-`npx expo install expo-secure-store` _Stockage des tokens et sessions_
-
-`npm i jose` _Gestion des tokens_
-
 ## Nestjs
 
 `npm install class-validator`
