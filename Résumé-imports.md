@@ -18,6 +18,12 @@
 
 `npm install expo-image`
 
+`npx expo install expo-auth-session expo-crypto`
+
+`npx expo install expo-secure-store`
+
+`npm i jose`
+
 ## Nestjs
 
 `npm install class-validator`
