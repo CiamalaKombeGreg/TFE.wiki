@@ -18,11 +18,11 @@
 
 `npm install expo-image`
 
-`npx expo install expo-auth-session expo-crypto`
+`npx expo install expo-auth-session expo-crypto` _Gestion des sessions_
 
-`npx expo install expo-secure-store`
+`npx expo install expo-secure-store` _Stockage des tokens et sessions_
 
-`npm i jose`
+`npm i jose` _Gestion des tokens_
 
 ## Nestjs
 
