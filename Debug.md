@@ -30,3 +30,12 @@ Solution : Un Appel API classique fonctionne simplement par une demande et un re
 En premier, j'ai dû donc mettre en place le CORS pour le serveur (Cross-origin ressources sharing). Une simple ligne `app.enableCors()` pour accepter les demandes de plusieurs origines dont les appels API depuis un appareil mobile. Cela permet aussi de renvoyé des résultats acceptable par d'autres appareils et origines.
 
 En deuxième, j'ai dû changer le header des envoies pour tout les appels API, cela se passe sur le front dans les hooks s'occupant des fetchs.
+
+## Requête POST
+contexte : Lors d'un appel API pour rajouter un congé, tous un système doit être mis en place pour pouvoir rentrer les données dans la database. Néanmoins, avec les relations de tables à tables, et une certaines complexité d'utilisation pour Prisma, cela a prit plus de temps que prévue à mettre en place
+
+Importance : C'est par ce système que l'application peut récupérer les demandes de congé demander, un point principale de l'application. Sans sa mise en place, l'application pert son utilité principale.
+
+## Calendrier
+
+## Authentification
