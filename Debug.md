@@ -14,3 +14,19 @@ Solution : Je suis rester une semaine entière à régler les problèmes de dép
 * Tailwindcss
 * babel (le plus important car c'est lui qui s'occupe de de transformer le code JS moderne en un JS adapté au native)
 
+En dernier, j'ai dû rajouter dans le fichier de configuration Tailwind les dossiers dans lequel le module devrait être utilisé.
+
+## Fetching (Front)
+Contexte : L'application à trois infrastructure principale : le front (react native expo), le back (Nestjs) et la database connecté au back (Postgres). Une différence contrairement à un projet web est que ce sont des appels API depuis un mobile qui devait être faites, le frontend étant une application téléchargé sur mobile contrairement à un frontend classique sur web.
+
+Cela veut aussi dire que le **localhost** n'est pas reconnu pas l'appareil, pire, cette dernière ainsi que le serveur n'autorisait pas le type de requête qui étaient reçu.
+
+Importance : Les appels API sont nécessaires à l'implémentation de toutes la logique de donnée avec l'utilisateur. La database n'étant accessible qu'à partir du backend, cela rendait leur utilisations **primordials**.
+
+Difficulté : Une manque de documentation sur le sujet a été un problème majeur, l'on ne parle pas d'un module ou dépendance mais d'une erreur... et une majorité de cas similaire datait de plusieurs années (obsolète).
+
+Solution : Un Appel API classique fonctionne simplement par une demande et un retour, dans le cadre de mon problème, je devais régler la demande (l'appel API du front depuis le mobile) et le retour (les données ou la confirmation du serveur).
+
+En premier, j'ai dû donc mettre en place le CORS pour le serveur (Cross-origin ressources sharing). Une simple ligne `app.enableCors()` pour accepter les demandes de plusieurs origines dont les appels API depuis un appareil mobile. Cela permet aussi de renvoyé des résultats acceptable par d'autres appareils et origines.
+
+En deuxième, j'ai dû changer le header des envoies pour tout les appels API, cela se passe sur le front dans les hooks s'occupant des fetchs.
