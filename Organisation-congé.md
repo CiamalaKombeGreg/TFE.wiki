@@ -127,4 +127,16 @@ Il s'agit d'une forme spécifique d'interruption de carrière qui permet d'assis
 
 Les périodes d'interruption des prestations doivent être d'un mois minimum et de 3 mois maximum, que ces périodes soient consécutives ou non. Cumulées, elles peuvent totaliser 12 mois maximum en cas d'interruption complète et 24 mois maximum en cas de réduction des prestations. Ces périodes sont doublées (24 mois et 48 mois) pour le travailleur vivant seul avec un ou plusieurs enfants à charge, en cas de maladie grave d'un enfant âgé de 16 ans maximum.
 
+### Congé de circonstances
+
+Les travailleurs ont le droit de s'absenter du travail, avec maintien de leur rémunération normale, à l'occasion de certains événements familiaux, pour l'accomplissement d'obligations civiques ou de missions civiles et en cas de comparution en justice. C'est ce qu'on appelle le "petit chômage".
+
+### Congé pour raison impérieuse
+
+Ces absences, notamment en cas de maladie, d'accident ou d'hospitalisation d'un proche, ne peuvent pas dépasser 10 jours par année civile et ne sont généralement pas rémunérées.
+
+### Congé éducation-payée
+
+Si vous travaillez dans le secteur privé et que vous souhaitez suivre une formation, vous pouvez bénéficier d’un congé-éducation payé. Ainsi, vous pouvez suivre votre formation, pendant ou en dehors des heures de travail, et être rémunéré comme d’habitude par votre employeur.
+
 ***
