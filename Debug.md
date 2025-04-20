@@ -57,3 +57,22 @@ Evolution :
 - Après avoir demander un peu partout (surtout à mes collègues de stage), j'ai trouver une librairie différent qui pourrait être plus abordable pour établir un calendrier plus facilement. [Flash Calendar](https://expo.dev/blog/build-fast-flexible-calendars-in-react-native-with-flash-calendar)
 
 ## Authentification
+Contexte : Dans le cadre de sécurité des informations promulgué dans l'application, il se doit que chaque utilisateur puisse s'authentifier via un système de **OAuth** lié à Google, en utilisant un système déjà mis-en-place pour restreindre la connection aux utilisateur d'une entreprise en particulier.
+
+Importance : En terme de sécurité, un système d'authentification est le minimum requis lorsque l'on crée une application où des informations confidentielles sensibles doivent être communiquées, gérées et sécurisées.
+
+Difficulté : Mettre ne place l'authentification sur mobile nécessite des clés et certificats disponible uniquement via certaines application, notamment l'App Store et Google Play. Dans un cadre de test, l'utilisation d'Expo Go est donc impossible (cela est explicitement dit sur la documentation que le système d'authentification n'est pas disponible pour Expo Go).
+
+Il faut aussi prendre en compte la façon dont les données reçus devront être gérer, je n'ai pourtant trouver aucun vidéo ou documentation qui rallie l'implémentation que je veux mettre en place : 
+1. L'utilisateur s'authentifie via à Google
+2. L'API de Google renvoie un token d'authentification
+3. L'utilisateur envoie le Token reçu au server de l'application
+4. Le server de l'application utilise se Token pour demander à Google une confirmation via une comparaison
+
+5a. Le token est valide et le compte existe donc l'utilisateur est connecté
+5b. Le token est valide mais le compte n'existe pas, donc il est crée
+5c. Le token n'est pas valide ou le compte n'a pas d'authorization pour accéder à l'application
+
+Solution : Après avoir malheureusement perdu une semaine à mettre en place un système non adapté à mon service, j'ai finalement utilisé la récente nouvelle ajout d'authentification qu'Expo propose. De plus, j'ai changé mon environnement de développement pour éviter les problème lié à **Expo Go**, néanmoins, cela veut aussi dire que pour le moment, chaque installations de librairie nécessite une nouvelle application pour l'appareil de test (en l'occurrence mon téléphone portable).
+
+Le système mit en place cette fois-ci est bien plus simple, moins complexe et bien plus adaptée aux futur changement qui devront être apporter.
