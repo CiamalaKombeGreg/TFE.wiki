@@ -86,4 +86,10 @@ Il est interdit de travailler un jour férié sauf dans les secteurs où le trav
 
 La réglementation sur les jours fériés ne concerne que le  secteur privé.
 
+### Vacances annuelles
+
+En Belgique, les travailleurs salariés occupés à temps plein bénéficient normalement de quatre semaines de congé par an.
+
+Le calcul du nombre de jours de congé et du pécule de vacances est toutefois différent pour les ouvriers, les employés, les apprentis, les artistes et les fonctionnaires.
+
 ***
