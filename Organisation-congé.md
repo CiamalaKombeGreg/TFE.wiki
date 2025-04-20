@@ -69,16 +69,16 @@ Ce congé permet aux travailleurs de suivre des formations afin d'améliorer leu
 
 Il y a dix jours fériés légaux par an :
 
-*le 1er janvier
-*le lundi de Pâques 
-*le 1er mai
-*l'Ascension
-*le lundi de Pentecôte
-*le 21 juillet
-*l'Assomption (15 août)
-*la Toussaint (1er novembre)
-*le 11 novembre
-*la Noël (25 décembre)
+* le 1er janvier
+* le lundi de Pâques 
+* le 1er mai
+* l'Ascension
+* le lundi de Pentecôte
+* le 21 juillet
+* l'Assomption (15 août)
+* la Toussaint (1er novembre)
+* le 11 novembre
+* la Noël (25 décembre)
 
 Ces jours ne sont pas prestés mais sont payés par l'employeur.
 
