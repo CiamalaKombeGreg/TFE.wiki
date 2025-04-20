@@ -6,6 +6,8 @@
 
 [NestJS configuration](https://www.youtube.com/watch?v=uWZ_6pDbLpU&t=1948s)
 
+[React native navigation](https://reactnavigation.org)
+
 [Google OAuth Expo](https://www.youtube.com/watch?v=V2YdhR1hVNw&t=6682s)
 
 [Flash calendar](https://expo.dev/blog/build-fast-flexible-calendars-in-react-native-with-flash-calendar)
