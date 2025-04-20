@@ -61,4 +61,29 @@ Ce congé permet aux travailleurs de suivre des formations afin d'améliorer leu
 
 > Remarques: Les conditions d'octroi et les modalités de ces congés varient selon la législation et la convention collective applicable. Il est conseillé de se renseigner auprès de son employeur ou d'un organisme compétent pour obtenir des informations précises.
 
+## Vacances annuelles
+
+[Vacances annuelles en Belgique](https://www.belgium.be/fr/emploi/conges_et_interruption_de_carriere/vacances_annuelles)
+
+### Jours fériés
+
+Il y a dix jours fériés légaux par an :
+
+*le 1er janvier
+*le lundi de Pâques 
+*le 1er mai
+*l'Ascension
+*le lundi de Pentecôte
+*le 21 juillet
+*l'Assomption (15 août)
+*la Toussaint (1er novembre)
+*le 11 novembre
+*la Noël (25 décembre)
+
+Ces jours ne sont pas prestés mais sont payés par l'employeur.
+
+Il est interdit de travailler un jour férié sauf dans les secteurs où le travail est autorisé le dimanche.
+
+La réglementation sur les jours fériés ne concerne que le  secteur privé.
+
 ***
