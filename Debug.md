@@ -36,6 +36,14 @@ contexte : Lors d'un appel API pour rajouter un congé, tous un système doit ê
 
 Importance : C'est par ce système que l'application peut récupérer les demandes de congé demander, un point principale de l'application. Sans sa mise en place, l'application pert son utilité principale.
 
+Difficulté : Prisma est un outil qui laisse énormément d'option lorsqu'il s'agit de créer une nouvelle entité dans une table, de plus en plus il y a de liens vers cette table (clé étrangère, relations uniques, etc), le plus complex la création de cette entité deviendra.
+
+Solution : Il n'y a pas de résolution miracle, il faut adapté la création d'une ligne en fonction des données requise, dans le cadre des tests, il n'y a pas besoin d'utilisateur ce qui rend le congé visible pour tous. Pour l'initialisation d'une ligne, j'ai dû donc rentrer les relations avec les utilisateurs comme 'non obligatoire', ceci changera dans le futur (un congé lié a personne est un congé qui ne sert à rien).
+
+Evolution : 
+- Un nouvelle attribut `isGlobal` sera ajouté dans le futur pour savoir si le congé devrait être visible pour tous le monde ou pas.
+- Un congé sera automatiquement lié à la personne qui la crée (on ne peut pas créer un congé pour quelqu'un d'autre et on n'en rajoute un uniquement si il nous concerne)
+
 ## Calendrier
 
 ## Authentification
