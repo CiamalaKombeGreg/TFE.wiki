@@ -106,4 +106,25 @@ Les pères et les "co-mères" peuvent bénéficier sous certaines conditions d'u
 
 Durant les 3 premiers jours de ce congé de **paternité/coparentalité**, l'employeur paie un salaire complet. Alors que les jours suivants sont indemnisés par la mutualité à hauteur de 82 % du salaire brut. 
 
+### Congé parental
+
+Le congé parental vous permet, temporairement, de suspendre ou de réduire vos prestations pour vous occuper de votre / vos enfant(s) de moins de 12 ans.
+
+Il existe 3 formes de congé parental : **complet**,  **½ temps** et **1/5**.
+
+### Congé pour soins palliatifs
+
+Vous pouvez bénéficier d’un congé pour vous permettre de donner des soins palliatifs, **c’est-à-dire de l’assistance (médicale, sociale, administrative, psychologique) et des soins à une personne souffrant d'une maladie incurable et se trouvant en phase terminale.**
+
+* Cette personne ne doit pas nécessairement être un membre de votre famille.
+* L'interruption peut être complète ou partielle (mi-temps ou réduction à 4/5e).
+* Ce congé est un droit et ne doit pas être autorisé par l'employeur. Il vous faut simplement lui remettre un certificat médical délivré par votre médecin traitant, qui atteste que vous allez donner des soins palliatifs. L'identité du patient ne doit pas être mentionnée.
+* Ce congé dure un mois et peut être prolongé d'un mois supplémentaire en remettant un nouveau certificat.
+
+### Congé pour assistance médicale
+
+Il s'agit d'une forme spécifique d'interruption de carrière qui permet d'assister ou d'octroyer des soins à un membre de sa famille (jusqu'au 2e degré) gravement malade. L'interruption peut être complète ou partielle (mi-temps ou réduction à 4/5e).
+
+Les périodes d'interruption des prestations doivent être d'un mois minimum et de 3 mois maximum, que ces périodes soient consécutives ou non. Cumulées, elles peuvent totaliser 12 mois maximum en cas d'interruption complète et 24 mois maximum en cas de réduction des prestations. Ces périodes sont doublées (24 mois et 48 mois) pour le travailleur vivant seul avec un ou plusieurs enfants à charge, en cas de maladie grave d'un enfant âgé de 16 ans maximum.
+
 ***
