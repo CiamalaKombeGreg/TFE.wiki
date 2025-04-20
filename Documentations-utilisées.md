@@ -4,6 +4,12 @@
 
 [Expo app](https://docs.expo.dev/tutorial/create-your-first-app/)
 
+[NestJS configuration](https://www.youtube.com/watch?v=uWZ_6pDbLpU&t=1948s)
+
 [Google OAuth Expo](https://www.youtube.com/watch?v=V2YdhR1hVNw&t=6682s)
 
 [Flash calendar](https://expo.dev/blog/build-fast-flexible-calendars-in-react-native-with-flash-calendar)
+
+[Expo documentation](https://docs.expo.dev)
+
+[React native documentation](https://reactnative.dev/docs/getting-started)
