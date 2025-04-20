@@ -45,5 +45,15 @@ Evolution :
 - Un congé sera automatiquement lié à la personne qui la crée (on ne peut pas créer un congé pour quelqu'un d'autre et on n'en rajoute un uniquement si il nous concerne)
 
 ## Calendrier
+Contexte : Un outil assez secondaire mais néanmoins important pour une localisation des dates recherché. Le calendrier est censé permettre de visuelles avoir une idée de l'horaire actuel d'une personne et des jours d'absences.
+
+Importance : Cette outil permet de rapidement se repérer sur les dates importants sans avoir à passer par le page des absences.
+
+Difficulté : De l'avis de plusieurs développeurs full stack et mobile, les calendriers mobile sont l'un des outils les plus compliqué à mettre en place à cause du manque de documentation, qui est nécessaire pour comprendre le grand nombre d'options disponible pour promouvoir le meilleur travail possible.
+
+Solution : Après plusieurs recherche, l'un des seul moyen de mettre en place certaines fonctionnalités sont via à des vidéos mais principalement à une recherche direct dans les modules et 'props' utilisé dans l'outil. Pour l'instant, le minimum à été d'afficher les absences encodés, plus tard, il faudra pouvoir les différencier grâce à des couleurs.
+
+Evolution : 
+- Après avoir demander un peu partout (surtout à mes collègues de stage), j'ai trouver une librairie différent qui pourrait être plus abordable pour établir un calendrier plus facilement. [Flash Calendar](https://expo.dev/blog/build-fast-flexible-calendars-in-react-native-with-flash-calendar)
 
 ## Authentification
