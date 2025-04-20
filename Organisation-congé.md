@@ -14,6 +14,10 @@
 * Congé parental
 * ...
 
+[Ici une liste de congés supplémentaire à prendre en compte !](https://emploi.belgique.be/fr/themes/jours-feries-et-conges)
+
+La plupart congés rentre dans le domaine de l'exceptionnel (congés exceptionnels).
+
 ## 1. Congés liés à la parentalité:
 
 ### Congé de maternité:
@@ -56,9 +60,5 @@ Ce congé est accordé sous certaines conditions et sans rémunération. Il offr
 Ce congé permet aux travailleurs de suivre des formations afin d'améliorer leurs compétences. Il contribue au développement professionnel et à l'évolution de carrière.
 
 > Remarques: Les conditions d'octroi et les modalités de ces congés varient selon la législation et la convention collective applicable. Il est conseillé de se renseigner auprès de son employeur ou d'un organisme compétent pour obtenir des informations précises.
-
-[Ici une liste de congés supplémentaire à prendre en compte !](https://emploi.belgique.be/fr/themes/jours-feries-et-conges)
-
-La plupart congés rentre dans le domaine de l'exceptionnel (congés exceptionnels).
 
 ***
