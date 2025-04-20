@@ -92,4 +92,7 @@ En Belgique, les travailleurs salariés occupés à temps plein bénéficient no
 
 Le calcul du nombre de jours de congé et du pécule de vacances est toutefois différent pour les ouvriers, les employés, les apprentis, les artistes et les fonctionnaires.
 
+### Congé à l'adoption
+Chaque travailleur (homme ou femme) a droit à un congé d'adoption pour l'accueil dans sa famille d'un enfant.
+
 ***
