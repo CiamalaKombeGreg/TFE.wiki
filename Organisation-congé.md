@@ -93,6 +93,17 @@ En Belgique, les travailleurs salariés occupés à temps plein bénéficient no
 Le calcul du nombre de jours de congé et du pécule de vacances est toutefois différent pour les ouvriers, les employés, les apprentis, les artistes et les fonctionnaires.
 
 ### Congé à l'adoption
+
 Chaque travailleur (homme ou femme) a droit à un congé d'adoption pour l'accueil dans sa famille d'un enfant.
+
+### Congé de maternité
+
+Si vous apprenez que vous êtes enceinte, vous bénéficiez d'un congé de maternité et d'un un congé prénatal., dès cet instant, vous êtes protégée légalement. 
+
+### Congé de paternité et de coparentalité
+
+Les pères et les "co-mères" peuvent bénéficier sous certaines conditions d'un congé de naissance de 15 jours à prendre dans les 4 mois suivant la naissance. A partir du 1er janvier 2023, le nombre de jours qu'ils pourront prendre s'élèvera à 20 jours.
+
+Durant les 3 premiers jours de ce congé de **paternité/coparentalité**, l'employeur paie un salaire complet. Alors que les jours suivants sont indemnisés par la mutualité à hauteur de 82 % du salaire brut. 
 
 ***
