@@ -23,3 +23,5 @@
 `npm install class-validator`
 
 `npm install class-transformer`
+
+`npm install zod`
