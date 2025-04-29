@@ -18,6 +18,8 @@
 
 `npx expo install expo-auth-session expo-crypto expo-web-browser @expo/webpack-config @react-native-async-storage/async-storage`
 
+`npm install google-auth-library --save`
+
 ## Nestjs
 
 `npm install class-validator`
