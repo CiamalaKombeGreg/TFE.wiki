@@ -9,20 +9,19 @@
 * Affichage d'un congé sélectionné
 * Effacer un congé via un modal de confirmation
 * Affichage du profil d'utilisateur
+* Permissions et role des utilisateurs
+* Adaptation de la base de donnée
 
 ***
 
 ## En cours
 
 * Editer un congé déjà créer
-* Permissions et role des utilisateurs
 * Changer le status d'une demande (pour l'accepter ou la refuser)
-* Adaptation de la base de donnée
+* Notifications après : acceptation, refus ou changement
 
 ***
 
 ## A faire
-
-* Notifications après : acceptation, refus ou changement
 * Comptage de chèque repas
 * ...
