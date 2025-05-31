@@ -22,6 +22,8 @@
 
 `npm install google-auth-library --save`
 
+`npm i classnames`
+
 ## Nestjs
 
 `npm install class-validator`
