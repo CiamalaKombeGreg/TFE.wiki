@@ -31,3 +31,5 @@
 `npm install class-transformer`
 
 `npm install zod`
+
+`npm install nodemailer`
