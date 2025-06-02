@@ -24,6 +24,8 @@
 
 `npm i classnames`
 
+`npx expo install expo-document-picker`
+
 ## Nestjs
 
 `npm install class-validator`
