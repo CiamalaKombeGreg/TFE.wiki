@@ -37,3 +37,5 @@
 `npm install nodemailer`
 
 `npm i -D @types/multer`
+
+`npm install @nestjs/platform-express multer multer-s3 aws-sdk`
