@@ -21,3 +21,5 @@
 [React native documentation](https://reactnative.dev/docs/getting-started)
 
 [Expo file system](https://docs.expo.dev/versions/latest/sdk/filesystem/)
+
+[AWS API documentation for S3](https://docs.aws.amazon.com/AmazonS3/latest/API/Welcome.html)
