@@ -33,3 +33,5 @@
 `npm install zod`
 
 `npm install nodemailer`
+
+`npm i -D @types/multer`
