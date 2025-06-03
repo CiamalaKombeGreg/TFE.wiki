@@ -23,3 +23,5 @@
 [Expo file system](https://docs.expo.dev/versions/latest/sdk/filesystem/)
 
 [AWS API documentation for S3](https://docs.aws.amazon.com/AmazonS3/latest/API/Welcome.html)
+
+[Flash Calendar (because the one before was TRASH)](https://marceloprado.github.io/flash-calendar/fundamentals/usage)
