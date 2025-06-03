@@ -26,6 +26,8 @@
 
 `npx expo install expo-document-picker`
 
+`npm add @marceloterreiro/flash-calendar`
+
 ## Nestjs
 
 `npm install class-validator`
