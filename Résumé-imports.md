@@ -28,6 +28,8 @@
 
 `npm add @marceloterreiro/flash-calendar`
 
+`npx expo install @shopify/flash-list` (calendar dependencies)
+
 ## Nestjs
 
 `npm install class-validator`
