@@ -30,6 +30,8 @@
 
 `npx expo install @shopify/flash-list` (calendar dependencies)
 
+`npx expo install expo-splash-screen`
+
 ## Nestjs
 
 `npm install class-validator`
